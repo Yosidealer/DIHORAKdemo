@@ -1,0 +1,80 @@
+# DIHORAK – Game Documentation
+
+--------------------------------------------------
+
+## General Information
+
+**Title:** DIHORAK
+**Genre:** Text-Based Adventure RPG
+**Platform:** Windows Console (C#)
+**Developer:** Misha Verhave
+
+--------------------------------------------------
+
+## Game Concept
+
+DIHORAK is a dark psychological text-based adventure game. The player takes control of a 15-year-old boy whose body has died after a global nuclear war. Although his body is gone, his consciousness refuses to disappear. This phenomenon is known as the **Dihorak Reaction**, where the brain attempts to reconstruct reality using fragmented memories. As a result, the world becomes corrupted, unstable and filled with disturbing creatures.
+
+The objective of the game is to escape the Dihorak by exploring the remaining fragments of the player's mind and restoring enough neural stability.
+
+--------------------------------------------------
+
+## Gameplay
+
+The player explores three different locations:
+
+* Park
+* Hospital
+* School
+
+Each location allows the player to **Explore**, which starts a random battle against one of several enemies.
+
+Battles are turn-based. During each turn the player can:
+
+* Attack
+* Defend
+* Attempt to Run
+
+Defeating enemies rewards the player with experience (XP). Once enough XP has been collected, the player's consciousness stabilizes and the game ends.
+
+--------------------------------------------------
+
+## Battle System
+
+Every enemy inherits from a common **Enemy** class using C# inheritance. Each enemy has its own:
+
+* Name
+* Health Points (HP)
+* Attack Damage
+* XP Reward
+
+The player also has Health Points, Attack Damage and Experience Points. Combat continues until either the player or the enemy reaches 0 HP.
+
+--------------------------------------------------
+
+## Winning
+
+The player wins after collecting **1500 XP**, symbolizing that enough memories have been reconstructed to escape the Dihorak.
+
+--------------------------------------------------
+
+## Features
+
+* Text-based exploration
+* ASCII art interface
+* Background music using WAV files
+* Turn-based combat
+* Random enemy encounters
+* Enemy inheritance using object-oriented programming
+* Multiple explorable locations
+* Experience progression system
+
+--------------------------------------------------
+
+## Technologies
+
+* Language: C#
+* IDE: Visual Studio
+* Framework: .NET Framework 4.8
+* Audio: `System.Media.SoundPlayer`
+* User Interface: Windows Console
