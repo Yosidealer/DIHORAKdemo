@@ -1,0 +1,14 @@
+C:\Users\verha\Desktop\DIHORAK\DIHORAK\bin\Debug\DIHORAK.exe.config
+C:\Users\verha\Desktop\DIHORAK\DIHORAK\bin\Debug\DIHORAK.exe
+C:\Users\verha\Desktop\DIHORAK\DIHORAK\bin\Debug\DIHORAK.pdb
+C:\Users\verha\Desktop\DIHORAK\DIHORAK\obj\Debug\DIHORAK.csproj.AssemblyReference.cache
+C:\Users\verha\Desktop\DIHORAK\DIHORAK\obj\Debug\DIHORAK.csproj.CoreCompileInputs.cache
+C:\Users\verha\Desktop\DIHORAK\DIHORAK\obj\Debug\DIHORAK.exe
+C:\Users\verha\Desktop\DIHORAK\DIHORAK\obj\Debug\DIHORAK.pdb
+C:\Users\verha\Desktop\Own Sjit\DIHORAK\DIHORAK\bin\Debug\DIHORAK.exe.config
+C:\Users\verha\Desktop\Own Sjit\DIHORAK\DIHORAK\bin\Debug\DIHORAK.exe
+C:\Users\verha\Desktop\Own Sjit\DIHORAK\DIHORAK\bin\Debug\DIHORAK.pdb
+C:\Users\verha\Desktop\Own Sjit\DIHORAK\DIHORAK\obj\Debug\DIHORAK.csproj.AssemblyReference.cache
+C:\Users\verha\Desktop\Own Sjit\DIHORAK\DIHORAK\obj\Debug\DIHORAK.csproj.CoreCompileInputs.cache
+C:\Users\verha\Desktop\Own Sjit\DIHORAK\DIHORAK\obj\Debug\DIHORAK.exe
+C:\Users\verha\Desktop\Own Sjit\DIHORAK\DIHORAK\obj\Debug\DIHORAK.pdb
