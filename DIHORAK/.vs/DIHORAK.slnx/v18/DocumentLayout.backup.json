@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\verha\\Desktop\\Own Sjit\\DIHORAK\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{DA7C676D-7E9C-4AAE-B156-31543997DAF9}|DIHORAK\\DIHORAK.csproj|C:\\Users\\verha\\Desktop\\Own Sjit\\DIHORAK\\dihorak\\lostsoul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA7C676D-7E9C-4AAE-B156-31543997DAF9}|DIHORAK\\DIHORAK.csproj|solutionrelative:dihorak\\lostsoul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{DA7C676D-7E9C-4AAE-B156-31543997DAF9}|DIHORAK\\DIHORAK.csproj|c:\\users\\verha\\desktop\\own sjit\\dihorak\\dihorak\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DA7C676D-7E9C-4AAE-B156-31543997DAF9}|DIHORAK\\DIHORAK.csproj|solutionrelative:dihorak\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DA7C676D-7E9C-4AAE-B156-31543997DAF9}|DIHORAK\\DIHORAK.csproj|C:\\Users\\verha\\Desktop\\Own Sjit\\DIHORAK\\dihorak\\facelesschild.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DA7C676D-7E9C-4AAE-B156-31543997DAF9}|DIHORAK\\DIHORAK.csproj|solutionrelative:dihorak\\facelesschild.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DA7C676D-7E9C-4AAE-B156-31543997DAF9}|DIHORAK\\DIHORAK.csproj|C:\\Users\\verha\\Desktop\\Own Sjit\\DIHORAK\\dihorak\\lostsoul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DA7C676D-7E9C-4AAE-B156-31543997DAF9}|DIHORAK\\DIHORAK.csproj|solutionrelative:dihorak\\lostsoul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DA7C676D-7E9C-4AAE-B156-31543997DAF9}|DIHORAK\\DIHORAK.csproj|C:\\Users\\verha\\Desktop\\Own Sjit\\DIHORAK\\dihorak\\memorycrawler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -30,19 +30,20 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "FacelessChild.cs",
               "DocumentMoniker": "C:\\Users\\verha\\Desktop\\Own Sjit\\DIHORAK\\DIHORAK\\FacelessChild.cs",
               "RelativeDocumentMoniker": "DIHORAK\\FacelessChild.cs",
               "ToolTip": "C:\\Users\\verha\\Desktop\\Own Sjit\\DIHORAK\\DIHORAK\\FacelessChild.cs",
               "RelativeToolTip": "DIHORAK\\FacelessChild.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABBAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-24T07:41:25.506Z"
+              "WhenOpened": "2026-06-24T07:41:25.506Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -52,21 +53,23 @@
               "RelativeDocumentMoniker": "DIHORAK\\MemoryCrawler.cs",
               "ToolTip": "C:\\Users\\verha\\Desktop\\Own Sjit\\DIHORAK\\DIHORAK\\MemoryCrawler.cs",
               "RelativeToolTip": "DIHORAK\\MemoryCrawler.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-23T23:04:40.883Z"
+              "WhenOpened": "2026-06-23T23:04:40.883Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "LostSoul.cs",
               "DocumentMoniker": "C:\\Users\\verha\\Desktop\\Own Sjit\\DIHORAK\\DIHORAK\\LostSoul.cs",
               "RelativeDocumentMoniker": "DIHORAK\\LostSoul.cs",
               "ToolTip": "C:\\Users\\verha\\Desktop\\Own Sjit\\DIHORAK\\DIHORAK\\LostSoul.cs",
               "RelativeToolTip": "DIHORAK\\LostSoul.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABLAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-23T23:03:51.207Z"
+              "WhenOpened": "2026-06-23T23:03:51.207Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -76,19 +79,20 @@
               "RelativeDocumentMoniker": "DIHORAK\\Enimy.cs",
               "ToolTip": "C:\\Users\\verha\\Desktop\\Own Sjit\\DIHORAK\\DIHORAK\\Enimy.cs",
               "RelativeToolTip": "DIHORAK\\Enimy.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-23T23:01:20.443Z"
+              "WhenOpened": "2026-06-23T23:01:20.443Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\verha\\Desktop\\Own Sjit\\DIHORAK\\DIHORAK\\Program.cs",
               "RelativeDocumentMoniker": "DIHORAK\\Program.cs",
               "ToolTip": "C:\\Users\\verha\\Desktop\\Own Sjit\\DIHORAK\\DIHORAK\\Program.cs",
               "RelativeToolTip": "DIHORAK\\Program.cs",
-              "ViewState": "AgIAAPUCAAAAAAAAAAAcwB0DAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-22T09:27:20.8Z",
               "EditorCaption": ""

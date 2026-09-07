@@ -1,8 +1,4 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace DIHORAK
 {
@@ -19,6 +15,13 @@ namespace DIHORAK
             HP = hp;
             Attack = attack;
             XPReward = xpReward;
+        }
+
+        // Virtuele methode voor de unieke ability (Polymorphism)
+        public virtual void PerformTurn(ref int playerHP)
+        {
+            playerHP -= Attack;
+            Console.WriteLine("\n" + Name + " dealt " + Attack + " damage!");
         }
     }
 }

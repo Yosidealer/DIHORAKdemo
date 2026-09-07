@@ -507,7 +507,7 @@ if (key == ConsoleKey.Spacebar)
         foreach (char c in introSequence)
         {
             Console.Write(c);
-            Thread.Sleep(0);
+            Thread.Sleep(20);
         }
 
         ConsoleKey startKey = Console.ReadKey(true).Key;
@@ -784,12 +784,10 @@ void Battle(Enemy enemy)
         // Enemy turn
         if (enemyGetsTurn)
         {
-            playerHP -= enemy.Attack;
+            enemy.PerformTurn(ref playerHP);
 
             if (playerHP < 0)
                 playerHP = 0;
-
-            Console.WriteLine("\n" + enemy.Name + " dealt " + enemy.Attack + " damage!");
         }
 
         // Player dood?
